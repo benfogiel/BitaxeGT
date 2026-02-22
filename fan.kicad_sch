@@ -2300,7 +2300,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTNO" "EMC2103-4-AP-TR"
+		(property "PARTNO" "EMC2103-2-AP-TR"
 			(at 132.08 122.428 0)
 			(effects
 				(font
